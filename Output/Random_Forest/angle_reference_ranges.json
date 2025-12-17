@@ -1,0 +1,146 @@
+{
+    "BaddhaKonasana": {
+        "mean": {
+            "left_elbow_angle": 203.19855144815838,
+            "right_elbow_angle": 159.4823897265533,
+            "left_shoulder_angle": 38.90641132621102,
+            "right_shoulder_angle": 15.663389523110139,
+            "left_knee_angle": 245.02724332871367,
+            "right_knee_angle": 89.51659373454898
+        },
+        "std": {
+            "left_elbow_angle": 16.07885844353043,
+            "right_elbow_angle": 19.619987691857876,
+            "left_shoulder_angle": 97.36989878568866,
+            "right_shoulder_angle": 44.92591310401055,
+            "left_knee_angle": 81.89049689722896,
+            "right_knee_angle": 73.71463248955904
+        }
+    },
+    "ArdhaChandrasana": {
+        "mean": {
+            "left_elbow_angle": 158.75119093446293,
+            "right_elbow_angle": 208.12699027538963,
+            "left_shoulder_angle": 90.7108237108975,
+            "right_shoulder_angle": 104.50073635137258,
+            "left_knee_angle": 183.340999886904,
+            "right_knee_angle": 183.80819975696767
+        },
+        "std": {
+            "left_elbow_angle": 35.90303425124435,
+            "right_elbow_angle": 41.01165750839392,
+            "left_shoulder_angle": 54.50258929939264,
+            "right_shoulder_angle": 90.48546186832098,
+            "left_knee_angle": 29.41115650398148,
+            "right_knee_angle": 28.493822163943463
+        }
+    },
+    "Natarajasana": {
+        "mean": {
+            "left_elbow_angle": 166.49103412451126,
+            "right_elbow_angle": 196.36138179731364,
+            "left_shoulder_angle": 130.81716359127014,
+            "right_shoulder_angle": 103.8429579646287,
+            "left_knee_angle": 175.5187332614908,
+            "right_knee_angle": 185.2978081493781
+        },
+        "std": {
+            "left_elbow_angle": 20.5563171298662,
+            "right_elbow_angle": 24.595731305350768,
+            "left_shoulder_angle": 61.46932810796039,
+            "right_shoulder_angle": 49.521502743803175,
+            "left_knee_angle": 19.015220021008314,
+            "right_knee_angle": 17.770198818815235
+        }
+    },
+    "DownwardDog": {
+        "mean": {
+            "left_elbow_angle": 175.6274406810102,
+            "right_elbow_angle": 136.93075145779085,
+            "left_shoulder_angle": 156.40990447079542,
+            "right_shoulder_angle": 216.1183654769035,
+            "left_knee_angle": 164.82252605400387,
+            "right_knee_angle": 183.75914511487363
+        },
+        "std": {
+            "left_elbow_angle": 45.42811680641815,
+            "right_elbow_angle": 56.43888190612978,
+            "left_shoulder_angle": 88.8757112131537,
+            "right_shoulder_angle": 108.03636241210125,
+            "left_knee_angle": 74.44599343662598,
+            "right_knee_angle": 69.29429475227653
+        }
+    },
+    "Triangle": {
+        "mean": {
+            "left_elbow_angle": 163.016636054899,
+            "right_elbow_angle": 182.79027269653702,
+            "left_shoulder_angle": 87.61231624500822,
+            "right_shoulder_angle": 158.88921761763282,
+            "left_knee_angle": 205.77815391170802,
+            "right_knee_angle": 195.57136271202972
+        },
+        "std": {
+            "left_elbow_angle": 18.532795240303294,
+            "right_elbow_angle": 44.639510712796714,
+            "left_shoulder_angle": 28.283785909048696,
+            "right_shoulder_angle": 85.68054340546227,
+            "left_knee_angle": 24.17955946400703,
+            "right_knee_angle": 24.90564961606969
+        }
+    },
+    "UtkataKonasana": {
+        "mean": {
+            "left_elbow_angle": 169.51740285906448,
+            "right_elbow_angle": 187.2287269953994,
+            "left_shoulder_angle": 82.01422744266878,
+            "right_shoulder_angle": 86.04080343468337,
+            "left_knee_angle": 223.6411515737676,
+            "right_knee_angle": 144.50954299848405
+        },
+        "std": {
+            "left_elbow_angle": 90.50372721887145,
+            "right_elbow_angle": 89.11945461929223,
+            "left_shoulder_angle": 65.82004636138785,
+            "right_shoulder_angle": 73.24928359993704,
+            "left_knee_angle": 32.29455983100723,
+            "right_knee_angle": 34.9804013043947
+        }
+    },
+    "Veerabhadrasana": {
+        "mean": {
+            "left_elbow_angle": 166.8934921059834,
+            "right_elbow_angle": 180.8552788448418,
+            "left_shoulder_angle": 97.44560456399346,
+            "right_shoulder_angle": 97.31599511542308,
+            "left_knee_angle": 200.11129269027333,
+            "right_knee_angle": 159.69867160160277
+        },
+        "std": {
+            "left_elbow_angle": 23.77347570620813,
+            "right_elbow_angle": 19.0068739340891,
+            "left_shoulder_angle": 34.914078981250825,
+            "right_shoulder_angle": 33.44148120355888,
+            "left_knee_angle": 24.91196311678605,
+            "right_knee_angle": 27.125630512929714
+        }
+    },
+    "Vrukshasana": {
+        "mean": {
+            "left_elbow_angle": 202.85945062739077,
+            "right_elbow_angle": 145.3994493850326,
+            "left_shoulder_angle": 110.11464494448738,
+            "right_shoulder_angle": 111.82692492601971,
+            "left_knee_angle": 195.3355558301976,
+            "right_knee_angle": 161.04116639284806
+        },
+        "std": {
+            "left_elbow_angle": 81.88184068379718,
+            "right_elbow_angle": 80.25427757594039,
+            "left_shoulder_angle": 77.25270409601805,
+            "right_shoulder_angle": 81.4372498116342,
+            "left_knee_angle": 46.782828381985134,
+            "right_knee_angle": 52.068096144194946
+        }
+    }
+}
